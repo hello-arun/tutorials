@@ -92,7 +92,7 @@ def set_legend(axes):
 subplots = [1, 1]
 figsize = [89, 75]  # in mm
 labels = [
-    [[r"Strain $(\epsilon_{11})$", "2D Polarization (pC/m)"]],
+    [[r"Strain $(\epsilon_{11})$", r"$\Delta$ Polarization(2D) (pC/m)"]],
 ]  # [[[xlabel,ylabel]]]
 limits = [
     [[-0.01, 0.01, -6, 6]]
@@ -109,17 +109,20 @@ def plot(axes):
                                skipinitialspace=True, comment="#")
             print(data)
             strain = data["strain"]
-            height = 20*100 # Height in picometer
+            height = 20*100  # Height in picometer
             pol_3d = data["polarization"]
-            pol0 = pol_3d[strain.index[strain == 0][0]]
-            pol_3d -= pol0
+            quanta_3d = data["quanta"]
             pol_2d = pol_3d*height
             print(pol_3d)
+            shift = np.array([0,0,0,0,0])
+            pol_ref = pol_2d[strain.index[strain == 0][0]]
+            pol_2d = (pol_3d+quanta_3d*shift)*height
+            pol_2d -= pol_ref
             ax.plot(
                 strain,
                 pol_2d,
                 ".-",
-                label="h_BN",
+                label="h-BN",
             )
     # uncomment to give final touch
     set_labels(axes, labels)
@@ -131,12 +134,12 @@ def plot(axes):
 fig, (axes) = init(figsize, subplots)
 plot(axes)
 fig.subplots_adjust(
-top=0.965,
-bottom=0.155,
-left=0.16,
-right=0.935,
-hspace=0.2,
-wspace=0.2)
-fig_name = "001-example.svg"
+    top=0.965,
+    bottom=0.155,
+    left=0.175,
+    right=0.935,
+    hspace=0.2,
+    wspace=0.2)
+fig_name = "001-polarization.png"
 fig.savefig(f"{fig_name}", dpi=100)
 plt.show()
