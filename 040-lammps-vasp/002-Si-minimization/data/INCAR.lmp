@@ -39,7 +39,7 @@ elif "${mode} == zmq" &
     thermo 1
     velocity all create 300 12345 loop geom
     thermo_style custom step temp pe ke lx ly lz  pxx pyy pzz press 
-    fix	fheating all npt temp 1.0 300.0 $(1000*dt) iso 16 0 $(2500*dt)
+    fix	fheating all npt temp 300.0 300.0 $(100*dt) iso 0 0 $(1000*dt)
     dump dmpHeat all atom 1 trj-heat.lammpstrj
     run 6000
     dump dmpHeat all atom 1 trj-heat.lammpstrj
