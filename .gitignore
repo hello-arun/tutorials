@@ -1,0 +1,30 @@
+# Licensed VASP pseudopotentials: never commit these
+POTCAR
+POTCAR.*
+
+# Large VASP restart and charge files
+WAVECAR
+CHG
+CHGCAR
+AECCAR*
+LOCPOT
+ELFCAR
+
+# Secrets and personal config
+.env
+.bashrc*
+*.pem
+id_rsa*
+id_ed25519*
+
+# Third-party material removed from the repo: link to it instead
+helvetica-font-family.zip
+45-wanniertools/school.pdf
+45-wanniertools/manual.pdf
+45-wanniertools/tutorial.pdf
+45-wanniertools/EPW-School/Mon.4.Pizzi.pdf
+20-quantum-espresso/001-parallelisation/6 parallalization.pdf
+30-vasp/060-ab-initio-md/vaspinfo.docx
+
+# Editor
+.vscode/

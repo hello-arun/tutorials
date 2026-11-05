@@ -4,6 +4,10 @@ This repository is created to provided neat implementation of some common comput
 
 Code to automate various caluculation along with some common mistakes and error is included. Content is frequently revised to update the most optimum solution.
 
+## VASP pseudopotentials
+
+`POTCAR` files are covered by the VASP licence and are not included in this repository. Generate them from your own licensed copy of the VASP pseudopotentials, for example with the `get-POTCAR.sh` scripts in the examples.
+
 ## Building the conda environment
 
 All dependencies are included in `environment.yml` file. We can either have environment setup in our own project directory 

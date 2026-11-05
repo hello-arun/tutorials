@@ -63,10 +63,10 @@ In my opinion latex font are best but it suggests
 ```
 **“Arial or Helvetica, always.”**
 ```
-Arial are quite old and they actually do not look good. So the only option that we have is [Helvetica](./Helvetica-Font-Family.zip). Helvetica fonts do not come with matplotlib by default. So we have to download them separetely and add them to matplotlib **TTF fonts** folder.The [Helvetica fonts family](./Helvetica-Font-Family.zip) is provided in this git repository.
+Arial are quite old and they actually do not look good. So the only option that we have is Helvetica. Helvetica fonts do not come with matplotlib by default. So we have to get them separetely and add them to matplotlib **TTF fonts** folder. Helvetica is a commercial font and is not provided in this git repository, so use your own licensed copy or the free look-alike [TeX Gyre Heros](https://www.gust.org.pl/projects/e-foundry/tex-gyre/heros).
 
 
-1. Extract all [Helvetica](./Helvetica-Font-Family.zip) fonts.
+1. Extract all the font files.
 2. Find matplotlib fonts folder.
 
 Generally matplotlib access the fonts from `{active-env}/lib/python3.10/site-packages/matplotlib/mpl-data/fonts/ttf` on Linux or `{active-env}\Lib\site-packages\matplotlib\mpl-data\fonts` on Windows. If this directory does not work then find path by these commands

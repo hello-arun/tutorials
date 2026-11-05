@@ -1,6 +1,6 @@
 # **Ab Initio MD**
 
-*You should read vasp-info.docx it is really good guide.*
+*You should read [vaspinfo.docx](https://uregina.ca/~eastalla/vaspinfo.docx) it is really good guide.*
 
 In [MD](https://en.wikipedia.org/wiki/Molecular_dynamics) simulations, the motion of atoms (or molecules) at a specific temperature is simulated by means of the [classical equation of motion](https://en.wikipedia.org/wiki/Lagrangian_mechanics). In other words, each iteration simulates a time step, where atoms are treated as classical particles subject to forces as in [Newton's second law](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion). When these forces are computed quantum mechanically using *ab-initio* methods, one speaks of *ab-initio* MD. To employ the [canonical ensemble](https://en.wikipedia.org/wiki/Canonical_ensemble), or [NVT ensemble](https://en.wikipedia.org/wiki/Canonical_ensemble), the calculation must be done at constant number of particles (N), constant volume (V) and constant temperature (T).
 
